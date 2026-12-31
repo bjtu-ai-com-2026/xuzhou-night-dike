@@ -20,7 +20,7 @@ panel.onclose=()=>{
 window.onhashchange=route
 route()
 
-const original=[0,0,0,0,1,1,0]
+const original=[1,1,0,0,1,1,0]
 let bits=original.slice()
 function syndrome(data){
   return data.reduce((n,b,i)=>b?n^(i+1):n,0)
@@ -47,3 +47,4 @@ bits.forEach((_,i)=>{
 })
 $('#reset').onclick=()=>{bits=original.slice();update()}
 update()
+
